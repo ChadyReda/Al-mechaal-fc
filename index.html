@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="site.title">FC Champions</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img width="40px" style="scale: 2;" src="/assets/images/almichaal.png" alt="">
+                <span data-i18n="site.team_name">FC Champions</span>
+            </a>
+            
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link active" data-i18n="nav.home">Accueil</a></li>
+                <li><a href="about.html" class="nav-link" data-i18n="nav.about">À Propos</a></li>
+                <li><a href="gallery.html" class="nav-link" data-i18n="nav.gallery">Galerie</a></li>
+                <li><a href="membership.html" class="nav-link" data-i18n="nav.membership">Adhésion</a></li>
+                <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+                <li>
+                    <div class="language-switcher">
+                        <button class="lang-btn" data-lang="fr">FR</button>
+                        <span class="lang-separator">|</span>
+                        <button class="lang-btn" data-lang="ar">AR</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 data-i18n="home.hero_title">Club de Football Champions</h1>
+                <p class="hero-text" data-i18n="home.hero_subtitle">Rejoignez l'équipe qui combine passion, technique et esprit d'équipe. Entraînements professionnels, matches réguliers, ambiance garantie.</p>
+                <div class="hero-buttons">
+                    <a href="membership.html" class="btn btn-primary" data-i18n="home.join_team">Rejoindre l'Équipe</a>
+                    <a href="contact.html" class="btn btn-secondary" data-i18n="home.contact_us">Nous Contacter</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Info Sections -->
+    <section class="quick-info">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 data-i18n="home.location">Localisation</h3>
+                    <p data-i18n="home.location_address">El mkansa 1<br>bloc c</p>
+                    <p data-i18n="home.location_city">Casablanca, Morocco</p>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 data-i18n="home.membership">Adhésion</h3>
+                    <p data-i18n="home.membership_info">Rejoignez notre communauté de plus de 150 joueurs passionnés. Tous niveaux acceptés.</p>
+                    <a href="membership.html" class="btn btn-small" data-i18n="home.learn_more">En savoir plus →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title" data-i18n="home.why_us">Pourquoi Nous Choisir</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-trophy"></i>
+                    <h3 data-i18n="home.pro_coaches">Entraîneurs Professionnels</h3>
+                    <p data-i18n="home.pro_coaches_desc">Coachés par d'anciens professionnels.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3 data-i18n="home.regular_matches">Matches Réguliers</h3>
+                    <p data-i18n="home.regular_matches_desc">Compétitions locales et tournois chaque semaine.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3 data-i18n="home.fitness">Programme Fitness</h3>
+                    <p data-i18n="home.fitness_desc">Entraînement physique spécialisé pour améliorer vos performances.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-handshake"></i>
+                    <h3 data-i18n="home.community">Communauté</h3>
+                    <p data-i18n="home.community_desc">Ambiance familiale et événements sociaux réguliers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 data-i18n="site.team_name">FC Champions</h3>
+                    <p data-i18n="footer.tagline">Passion • Performance • Professionnalisme</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.quick_links">Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">À Propos</a></li>
+                        <li><a href="membership.html" data-i18n="nav.membership">Adhésion</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> <p style="display: inline;" data-i18n="footer.phone">+33 1 23 45 67 89</p></li>
+                        <li><i class="fas fa-envelope"></i> <p style="display: inline;" data-i18n="footer.email">info@fcchampions.fr</p></li>
+                        <li><i class="fas fa-map-marker-alt"></i> <p style="display: inline;" data-i18n="home.location_address">Complexe Sportif Les Champions</p></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.follow_us">Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">© 2024 FC Champions. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script defer src="assets/js/translation.js"></script>
+    <script defer src="assets/js/i18n.js"></script>
+    <script defer src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="site.gallery_title">Galerie - FC Champions</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img width="40px" style="scale: 2;" src="/assets/images/almichaal.png" alt="">
+                <span data-i18n="site.team_name">FC Champions</span>
+            </a>
+            
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link" data-i18n="nav.home">Accueil</a></li>
+                <li><a href="about.html" class="nav-link" data-i18n="nav.about">À Propos</a></li>
+                <li><a href="gallery.html" class="nav-link active" data-i18n="nav.gallery">Galerie</a></li>
+                <li><a href="membership.html" class="nav-link" data-i18n="nav.membership">Adhésion</a></li>
+                <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+                <li>
+                    <div class="language-switcher">
+                        <button class="lang-btn" data-lang="fr">FR</button>
+                        <span class="lang-separator">|</span>
+                        <button class="lang-btn" data-lang="ar">AR</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 data-i18n="gallery.title">Galerie Photos & Vidéos</h1>
+            <p data-i18n="gallery.subtitle">Moments forts, entraînements, matches et événements</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all" data-i18n="gallery.all">Tout</button>
+                <button class="filter-btn" data-filter="matches" data-i18n="gallery.matches">Matches</button>
+                <button class="filter-btn" data-filter="training" data-i18n="gallery.training">Entraînements</button>
+                <button class="filter-btn" data-filter="events" data-i18n="gallery.events">Événements</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Photos will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title" data-i18n="gallery.video_highlights">Vidéos des Moments Forts</h2>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail" data-video="assets/videos/video-1.mp4">
+                        <img src="" alt="Video Preview">
+                        <div class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+
+                    <h3 data-i18n="gallery.video2_title"></h3>
+                    <p data-i18n="gallery.video2_desc"></p>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" data-video="assets/videos/video-2.mp4">
+                        <img src="assets/images/team-1.jpeg" alt="Match Highlights">
+                        <div class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+
+                    <h3 data-i18n="gallery.video1_title"></h3>
+                    <p data-i18n="gallery.video1_desc"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close">&times;</button>
+            <button class="lightbox-nav prev" id="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="lightbox-nav next" id="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- videos Lightbox Modal -->
+    <div class="videolightbox" id="videolightbox">
+        <div class="videolightbox-content">
+            <button class="videolightbox-close">&times;</button>
+
+            <video id="videolightbox-video" controls></video>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 data-i18n="site.team_name">FC Champions</h3>
+                    <p data-i18n="footer.tagline">Passion • Performance • Professionnalisme</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.quick_links">Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">À Propos</a></li>
+                        <li><a href="membership.html" data-i18n="nav.membership">Adhésion</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> <span data-i18n="footer.phone">+33 1 23 45 67 89</span></li>
+                        <li><i class="fas fa-envelope"></i> <span data-i18n="footer.email">info@fcchampions.fr</span></li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="home.location_address">Complexe Sportif Les Champions</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.follow_us">Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">© 2024 FC Champions. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/translation.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/gallery.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

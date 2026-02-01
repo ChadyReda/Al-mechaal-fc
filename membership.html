@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="site.membership_title">Adhésion - FC Champions</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img width="40px" style="scale: 2;" src="/assets/images/almichaal.png" alt="">
+                <span data-i18n="site.team_name">FC Champions</span>
+            </a>
+            
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link" data-i18n="nav.home">Accueil</a></li>
+                <li><a href="about.html" class="nav-link" data-i18n="nav.about">À Propos</a></li>
+                <li><a href="gallery.html" class="nav-link" data-i18n="nav.gallery">Galerie</a></li>
+                <li><a href="membership.html" class="nav-link active" data-i18n="nav.membership">Adhésion</a></li>
+                <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+                <li>
+                    <div class="language-switcher">
+                        <button class="lang-btn" data-lang="fr">FR</button>
+                        <span class="lang-separator">|</span>
+                        <button class="lang-btn" data-lang="ar">AR</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 data-i18n="membership.title">Rejoignez Notre Club</h1>
+            <p data-i18n="membership.subtitle">Devenez membre du FC Champions et vivez votre passion du football</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="membership.benefits_title">Avantages de l'Adhésion</h2>
+            <div class="benefits-grid">
+                <div class="benefit">
+                    <i class="fas fa-futbol"></i>
+                    <h3 data-i18n="membership.benefit1_title">Entraînements Réguliers</h3>
+                    <p data-i18n="membership.benefit1_desc">3 sessions par semaine avec entraîneurs certifiés UEFA</p>
+                </div>
+                <div class="benefit">
+                    <i class="fas fa-tshirt"></i>
+                    <h3 data-i18n="membership.benefit2_title">Équipement Complet</h3>
+                    <p data-i18n="membership.benefit2_desc">Tenue officielle du club et équipement d'entraînement</p>
+                </div>
+                <div class="benefit">
+                    <i class="fas fa-medal"></i>
+                    <h3 data-i18n="membership.benefit3_title">Compétitions</h3>
+                    <p data-i18n="membership.benefit3_desc">Participation aux championnats et tournois régionaux</p>
+                </div>
+                <div class="benefit">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3 data-i18n="membership.benefit4_title">Suivi Médical</h3>
+                    <p data-i18n="membership.benefit4_desc">Bilan physique annuel et suivi médical sportif</p>
+                </div>
+                <div class="benefit">
+                    <i class="fas fa-users"></i>
+                    <h3 data-i18n="membership.benefit5_title">Communauté</h3>
+                    <p data-i18n="membership.benefit5_desc">Événements sociaux, tournois amicaux, sorties d'équipe</p>
+                </div>
+                <div class="benefit">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3 data-i18n="membership.benefit6_title">Formation Continue</h3>
+                    <p data-i18n="membership.benefit6_desc">Ateliers techniques, tactiques et préparation mentale</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title" data-i18n="membership.who_can_join">Qui Peut Rejoindre?</h2>
+            <div class="who-grid">
+                <div class="who-card">
+                    <h3 data-i18n="membership.adults">Adultes</h3>
+                    <p data-i18n="membership.adults_desc">De 18 à 45 ans, tous niveaux acceptés</p>
+                    <ul>
+                        <li data-i18n="membership.adults_item1">3 entraînements par semaine</li>
+                        <li data-i18n="membership.adults_item2">Matches le weekend</li>
+                        <li data-i18n="membership.adults_item3">Programme physique adapté</li>
+                    </ul>
+                </div>
+                <div class="who-card">
+                    <h3 data-i18n="membership.youth">Jeunes (U18)</h3>
+                    <p data-i18n="membership.youth_desc">De 12 à 17 ans, formation complète</p>
+                    <ul>
+                        <li data-i18n="membership.youth_item1">Formation technique et tactique</li>
+                        <li data-i18n="membership.youth_item2">Suivi scolaire possible</li>
+                        <li data-i18n="membership.youth_item3">Compétitions adaptées à l'âge</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="membership.requirements">Exigences</h2>
+            <div class="requirements">
+                <div class="requirements-list">
+                    <div class="requirement">
+                        <i class="fas fa-file-medical"></i>
+                        <div>
+                            <h3 data-i18n="membership.req1_title">Certificat Médical</h3>
+                            <p data-i18n="membership.req1_desc">Certificat de non-contre-indication à la pratique du football (obligatoire)</p>
+                        </div>
+                    </div>
+                    <div class="requirement">
+                        <i class="fas fa-file-signature"></i>
+                        <div>
+                            <h3 data-i18n="membership.req2_title">Inscription</h3>
+                            <p data-i18n="membership.req2_desc">Formulaire d'inscription complété et dossier administratif complet</p>
+                        </div>
+                    </div>
+                    <div class="requirement">
+                        <i class="fas fa-handshake"></i>
+                        <div>
+                            <h3 data-i18n="membership.req4_title">Engagement</h3>
+                            <p data-i18n="membership.req4_desc">Respect du règlement intérieur et engagement à participer régulièrement</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title" data-i18n="membership.pricing_title">Tarifs & Conditions</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3 data-i18n="membership.category_adults">Adultes</h3>
+                    <div class="price">900dh <span data-i18n="membership.per_year">/an</span></div>
+                    <ul>
+                        <li data-i18n="membership.price_item1">Tous les entraînements</li>
+                        <li data-i18n="membership.price_item2">Tenue officielle incluse</li>
+                        
+                        <li data-i18n="membership.price_item4">Accès aux installations</li>
+                    </ul>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-badge" data-i18n="membership.most_popular">Le Plus Populaire</div>
+                    <h3 data-i18n="membership.category_youth">Jeunes (U18)</h3>
+                    <div class="price">300dh <span data-i18n="membership.per_year">/an</span></div>
+                    <ul>
+                        <li data-i18n="membership.price_item1">Tous les entraînements</li>
+                        <li data-i18n="membership.price_item2">Tenue officielle incluse</li>
+                        
+                        <li data-i18n="membership.price_item5">Suivi personnalisé</li>
+                    </ul>
+                </div>
+                
+            </div>
+            <div class="pricing-note">
+                <p data-i18n="membership.payment_note">Paiement possible en 3 fois sans frais. Réduction famille disponible.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-i18n="membership.ready_to_join">Prêt à Nous Rejoindre?</h2>
+                <p data-i18n="membership.cta_text">Contactez-nous pour un essai gratuit ou pour plus d'informations</p>
+                <a href="contact.html" class="btn btn-primary btn-large" data-i18n="membership.contact_now">Nous Contacter Maintenant</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 data-i18n="site.team_name">FC Champions</h3>
+                    <p data-i18n="footer.tagline">Passion • Performance • Professionnalisme</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.quick_links">Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">À Propos</a></li>
+                        <li><a href="membership.html" data-i18n="nav.membership">Adhésion</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> <span data-i18n="footer.phone">+33 1 23 45 67 89</span></li>
+                        <li><i class="fas fa-envelope"></i> <span data-i18n="footer.email">info@fcchampions.fr</span></li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="home.location_address"></span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.follow_us">Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">© 2026 FC Champions. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/translation.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

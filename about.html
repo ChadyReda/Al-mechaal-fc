@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="site.about_title">À Propos - FC Champions</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img width="40px" style="scale: 2;" src="/assets/images/almichaal.png" alt="">
+                <span data-i18n="site.team_name">FC Champions</span>
+            </a>
+            
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link" data-i18n="nav.home">Accueil</a></li>
+                <li><a href="about.html" class="nav-link active" data-i18n="nav.about">À Propos</a></li>
+                <li><a href="gallery.html" class="nav-link" data-i18n="nav.gallery">Galerie</a></li>
+                <li><a href="membership.html" class="nav-link" data-i18n="nav.membership">Adhésion</a></li>
+                <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+                <li>
+                    <div class="language-switcher">
+                        <button class="lang-btn" data-lang="fr">FR</button>
+                        <span class="lang-separator">|</span>
+                        <button class="lang-btn" data-lang="ar">AR</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 data-i18n="about.title">À Propos de Notre Club</h1>
+            <p data-i18n="about.subtitle">Découvrez notre histoire, notre vision et notre équipe</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-title" data-i18n="about.history">Notre Histoire</h2>
+                <div class="history-content">
+                    <div class="history-text">
+                        <p data-i18n="about.history_para1">Fondé en 1995 par un groupe de passionnés de football, le FC Champions est né d'une vision simple : créer un club accessible à tous, où la passion du football rencontre l'excellence sportive.</p>
+                        <p data-i18n="about.history_para2">Depuis plus de 25 ans, nous avons formé des centaines de joueurs, remporté de nombreux championnats régionaux, et surtout, construit une communauté solide autour des valeurs du sport.</p>
+                        <p data-i18n="about.history_para3">Notre club a évolué d'une petite équipe locale à une structure professionnelle avec plusieurs catégories d'âge et des installations modernes.</p>
+                    </div>
+                    <div class="history-image">
+                        <img src="/assets/images/team-hero.jpeg" alt="Team History">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about.vision_mission">Vision & Mission</h2>
+            <div class="vision-grid">
+                <div class="vision-card">
+                    <i class="fas fa-eye"></i>
+                    <h3 data-i18n="about.vision_title">Notre Vision</h3>
+                    <p data-i18n="about.vision_text">Être le club de football de référence dans notre région, reconnu pour l'excellence de sa formation, son esprit sportif et son impact positif sur la communauté.</p>
+                </div>
+                <div class="vision-card">
+                    <i class="fas fa-bullseye"></i>
+                    <h3 data-i18n="about.mission_title">Notre Mission</h3>
+                    <p data-i18n="about.mission_text">Offrir à chaque joueur, quel que soit son niveau, l'opportunité de progresser, de s'épanouir et de vivre sa passion du football dans un environnement professionnel et bienveillant.</p>
+                </div>
+                <div class="vision-card">
+                    <i class="fas fa-star"></i>
+                    <h3 data-i18n="about.values_title">Nos Valeurs</h3>
+                    <p data-i18n="about.values_text">Respect, esprit d'équipe, excellence, plaisir du jeu et engagement communautaire sont les piliers de notre club.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about.coaches_staff">Entraîneurs & Staff</h2>
+            <div class="coaches-grid">
+                <div class="coach-card" style="max-width: 400px;">
+                    <img src="/assets/images/leader.jpeg" alt="Head Coach">
+                    <h3>mohammed kabir</h3>
+                    <p class="coach-role" data-i18n="about.head_coach">Entraîneur Principal</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about.training_schedule">Horaires d'Entraînement</h2>
+            <div class="schedule-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th data-i18n="about.day">Jour</th>
+                            <th data-i18n="about.time">Heure</th>
+                            <th data-i18n="about.group">Groupe</th>
+                            <th data-i18n="about.location">Lieu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-i18n="about.monday">Lundi</td>
+                            <td>18:00 - 20:00</td>
+                            <td data-i18n="about.adults">Adultes</td>
+                            <td data-i18n="about.main_field">Terrain Principal</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="about.tuesday">Mardi</td>
+                            <td>17:00 - 19:00</td>
+                            <td data-i18n="about.youth">Jeunes (U18)</td>
+                            <td data-i18n="about.second_field">Terrain Secondaire</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="about.wednesday">Mercredi</td>
+                            <td>18:30 - 20:30</td>
+                            <td data-i18n="about.adults">Adultes</td>
+                            <td data-i18n="about.main_field">Terrain Principal</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="about.saturday">Samedi</td>
+                            <td>09:00 - 11:00</td>
+                            <td data-i18n="about.all_groups">Tous Groupes</td>
+                            <td data-i18n="about.main_field">Terrain Principal</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 data-i18n="site.team_name">FC Champions</h3>
+                    <p data-i18n="footer.tagline">Passion • Performance • Professionnalisme</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.quick_links">Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">À Propos</a></li>
+                        <li><a href="membership.html" data-i18n="nav.membership">Adhésion</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> <span data-i18n="footer.phone">+33 1 23 45 67 89</span></li>
+                        <li><i class="fas fa-envelope"></i> <span data-i18n="footer.email">info@fcchampions.fr</span></li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="home.location_address">Complexe Sportif Les Champions</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.follow_us">Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">© 2024 FC Champions. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/translation.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
