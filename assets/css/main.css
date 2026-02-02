@@ -261,7 +261,7 @@ body[dir="rtl"] .nav-link.active::after {
 /* Hero Section */
 .hero {
     position: relative;
-    height: 80vh;
+    height: 85vh;
     min-height: 600px;
     background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
                 url("/assets/images/team-hero.jpeg") center/cover no-repeat;
@@ -398,9 +398,7 @@ body[dir="rtl"] .section-title::after {
 
 /* History Content */
 .history-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 50px;
+    display: flex;
     align-items: center;
 }
 
@@ -1082,9 +1080,9 @@ body[dir="rtl"] .pricing-card li::before {
 
 /* Map Container */
 .map-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     margin-top: 40px;
 }
 
@@ -1467,9 +1465,11 @@ body[dir="rtl"] .footer-col ul li i {
     }
     
     .hero {
-        height: 60vh;
+        height: 75vh;
         min-height: 400px;
         margin-top: 70px;
+        padding-top: 60px;
+        padding-bottom: 60px;
     }
     
     .page-header {
