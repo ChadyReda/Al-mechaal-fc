@@ -1488,4 +1488,7 @@ body[dir="rtl"] .footer-col ul li i {
     .pricing-card {
         padding: 30px 20px;
     }
+    .google-map-frame {
+        max-width: 300px;
+    }
 }
